@@ -1,0 +1,10 @@
+# 옵시디언 로컬 전용 (PC마다 달라지는 것)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
